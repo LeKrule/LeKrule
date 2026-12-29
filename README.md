@@ -6,7 +6,7 @@ I also make my own products with Claude Code: I decide, design and review, and t
 
 **[adrianmedina.design](https://adrianmedina.design)** · [LinkedIn](https://www.linkedin.com/in/adrian-medina-sanchez/) · [Résumé](https://adrianmedina.design/assets/AdrianMedina-Resume.pdf) · [Email](mailto:adrianmedinasg@gmail.com)
 
-[<img src="https://adrianmedina.design/assets/img/ai-agent-workspace/cover.jpg" alt="AI agent workspace: an office where 36 AI agents work" width="100%">](https://adrianmedina.design/work/ai-agent-workspace.html)
+[<img src="https://adrianmedina.design/assets/img/ai-agent-workspace/cover.jpg?v=2" alt="AI agent workspace: an office where 36 AI agents work" width="100%">](https://adrianmedina.design/work/ai-agent-workspace.html)
 
 ## Work
 
